@@ -1,5 +1,5 @@
 <!-- future_events -->
-    <!-- Ny spelning -->
+    <!-- Ny spelning future_events -->
         <div class="textbox">
             <h2>Evenemang</h2>
             <h3>Datum: </h3>
@@ -9,14 +9,7 @@
             <h3>Fri entré/Entré: </h3>
         </div>
 
-    <!-- Ny spelning med länk -->
-        <div class="textbox">
-            <h2>Evenemang</h2>
-            <h3>Datum: </h3>
-            <h3>Plats: plats, address, stad</h3>
-            <h3>Öppet/Insläpp/På scen: </h3>
-            <h3>Ålder: </h3>
-            <h3>Fri entré/Entré: </h3>
+    <!-- Länkar till future_events -->
             <ul class="event_links">
                 <li>
                     <a href="" target="_blank" rel="noopener noreferrer">
@@ -24,29 +17,6 @@
                     </a>
                 </li>
             </ul>
-        </div>
-
-    <!-- Ny spelning med flera länkar -->
-        <div class="textbox">
-            <h2>Evenemang</h2>
-            <h3>Datum: </h3>
-            <h3>Plats: plats, address, stad</h3>
-            <h3>Öppet/Insläpp/På scen: </h3>
-            <h3>Ålder: </h3>
-            <h3>Fri entré/Entré: </h3>
-            <ul class="event_links">
-                <li>
-                    <a href="" target="_blank" rel="noopener noreferrer">
-                        @ på Instagram
-                    </a>
-                </li>
-                <li>
-                    <a href="" target="_blank" rel="noopener noreferrer">
-                        @ på Instagram
-                    </a>
-                </li>
-            </ul>
-        </div>
 
     <!-- Inga spelningar -->
         <div class="textbox">
@@ -61,16 +31,11 @@
             <h2>År</h2>
         </div>
 
-    <!-- Ny spelning utan länk -->
+    <!-- Ny spelning past_events -->
             <h3>Evenemang, Plats, Stad, Datum</h3>
 
     <!-- Länkar till past_events -->
             <ul class="event_links">
-                <li>
-                    <a href="" target="_blank" rel="noopener noreferrer">
-                        @ på Instagram
-                    </a>
-                </li>
                 <li>
                     <a href="" target="_blank" rel="noopener noreferrer">
                         @ på Instagram

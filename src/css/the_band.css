@@ -82,36 +82,6 @@
     color: oklch(0.9824 0.0049 236.62);
 }
 
-.carousel .btn {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    z-index: 2;
-    width: 2.625rem;
-    height: 2.625rem;
-    border: none;
-    border-radius: 50%;
-    background: oklch(0 0 0 / 0.55);
-    color: oklch(0.9824 0.0049 236.62);
-    font-size: 1.125rem;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.carousel .btn.prev {
-    left: 0.625rem;
-}
-
-.carousel .btn.next {
-    right: 0.625rem;
-}
-
-.carousel .btn:hover {
-    background: oklch(0 0 0 / 0.75);
-}
-
 @media (max-width: 1256px) {
     .memberlist {
         grid-template-columns: repeat(2, 1fr);
